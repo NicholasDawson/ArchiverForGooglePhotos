@@ -1,4 +1,8 @@
-# Google Photos Archiver
+# Google Photos Archiver (ARCHIVED)
+Update 11/23/26 - this repo has been archived. I hope everyone found this tool useful! I have unfortunatley not had the time to maintain this in recent years and I was also informed that the Google Photos API has changed which makes this type of script no longer possible.
+I've also personally moved away from Google Photos and now use [Immich](https://immich.app/) instead if anyone is looking for an open-source alternative.
+-Nick
+
 [![build-exe](https://github.com/NicholasDawson/ArchiverForGooglePhotos/actions/workflows/build-exe.yml/badge.svg)](https://github.com/NicholasDawson/ArchiverForGooglePhotos/actions/workflows/build-exe.yml)
 
 # Instructions:
